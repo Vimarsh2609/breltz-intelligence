@@ -1,0 +1,2 @@
+# Netlify SPA fallback so direct URL access and refresh work on all 9 routes
+/*    /index.html   200
